@@ -72,17 +72,21 @@ public class OrderRecyclerViewAdaptor extends RecyclerView.Adapter<OrderRecycler
                     @Override
                     public void onClick(DialogInterface dialog, int which) {
 
+                        int pos = holder.getBindingAdapterPosition();
+                        if (pos == RecyclerView.NO_POSITION) return;
+
+
                         new Thread(new Runnable() {
                             @Override
                             public void run() {
                                 try {
 
-                                    db.orderDao().deleteOrderById(list.get(position).getId());
+                                    db.orderDao().deleteOrderById(list.get(pos).getId());
                                     ((OrdersActivity) context).runOnUiThread(new Runnable() {
                                         @Override
                                         public void run() {
-                                            list.remove(position);
-                                            notifyItemRemoved(position);
+                                            list.remove(pos);
+                                            notifyItemRemoved(pos);
                                             Toast.makeText(context, "Delete order successfully...", Toast.LENGTH_LONG).show();
 
                                             ((OrdersActivity) context).checkEmpty();
@@ -137,16 +141,19 @@ public class OrderRecyclerViewAdaptor extends RecyclerView.Adapter<OrderRecycler
                 AppCompatButton cancel = dialog.findViewById(R.id.cancel);
                 AppCompatButton edit = dialog.findViewById(R.id.edit);
 
+                int pos = holder.getBindingAdapterPosition();
+                if (pos == RecyclerView.NO_POSITION) return;
+
                 Glide.with(context)
-                        .load(context.getResources().getIdentifier(list.get(position).getImg(), "drawable", context.getPackageName()))
+                        .load(context.getResources().getIdentifier(list.get(pos).getImg(), "drawable", context.getPackageName()))
                         .into(dimg);
 
-                dname.setText(list.get(position).getName());
-                dprice.setText(String.valueOf(list.get(position).getPrice()));
-                quantity = list.get(position).getCount();
+                dname.setText(list.get(pos).getName());
+                dprice.setText(String.valueOf(list.get(pos).getPrice()));
+                quantity = list.get(pos).getCount();
                 dcount.setText(String.valueOf(quantity));
-                dusername.setText(list.get(position).getUsername());
-                dphone.setText(list.get(position).getPhone());
+                dusername.setText(list.get(pos).getUsername());
+                dphone.setText(list.get(pos).getPhone());
 
 
                 dminus.setOnClickListener(new View.OnClickListener() {
@@ -191,20 +198,24 @@ public class OrderRecyclerViewAdaptor extends RecyclerView.Adapter<OrderRecycler
                             Toast.makeText(context, "Enter a valid 10-digit phone number", Toast.LENGTH_LONG).show();
                             return;
                         }
+                        int pos = holder.getBindingAdapterPosition();
+                        if (pos == RecyclerView.NO_POSITION) return;
+
+
                         new Thread(new Runnable() {
                             @Override
                             public void run() {
                                 DBHelper db = DBHelper.getInstance(context);
                                 try {
-                                    Orders o = new Orders(list.get(position).getId(), list.get(position).getImg(), list.get(position).getName(), quantity, list.get(position).getDescription(), du, dp, list.get(position).getPrice());
+                                    Orders o = new Orders(list.get(pos).getId(), list.get(pos).getImg(), list.get(pos).getName(), quantity, list.get(pos).getDescription(), du, dp, list.get(pos).getPrice());
                                     db.orderDao().UpdateOrder(o);
 
                                     ((OrdersActivity) context).runOnUiThread(new Runnable() {
                                         @Override
                                         public void run() {
                                             Toast.makeText(context, "Edit order successfully..", Toast.LENGTH_SHORT).show();
-                                            list.set(position, o);
-                                            notifyItemChanged(position);
+                                            list.set(pos, o);
+                                            notifyItemChanged(pos);
                                             dialog.dismiss();
                                         }
                                     });

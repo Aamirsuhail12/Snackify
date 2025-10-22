@@ -67,14 +67,19 @@ public class HomeRecyclerViewAdaptor extends RecyclerView.Adapter<HomeRecyclerVi
         if(position != RecyclerView.NO_POSITION){
 
             holder.itemView.setOnClickListener(new View.OnClickListener() {
+
+
                 @Override
                 public void onClick(View v) {
+                    int pos = holder.getBindingAdapterPosition();
+                    if (pos == RecyclerView.NO_POSITION) return;
+
                     Intent i = new Intent(context, ProductDetailActivity.class);
                     Bundle bundle = new Bundle();
-                    bundle.putString("img",list.get(position).getImg());
-                    bundle.putString("name",list.get(position).getName());
-                    bundle.putDouble("price",list.get(position).getPrice());
-                    bundle.putString("description",list.get(position).getDescription());
+                    bundle.putString("img",list.get(pos).getImg());
+                    bundle.putString("name",list.get(pos).getName());
+                    bundle.putDouble("price",list.get(pos).getPrice());
+                    bundle.putString("description",list.get(pos).getDescription());
                     i.putExtras(bundle);
                     context.startActivity(i);
                 }
