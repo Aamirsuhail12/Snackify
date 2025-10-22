@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:paddingBottom="40dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ProductDetailActivity"
+
+    >
+
+<!--    <include layout="@layout/toolbar"/>-->
+    <include
+        android:id="@+id/toolbari"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        layout="@layout/toolbar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+
+        android:scaleType="fitXY"
+        android:src="@drawable/ic_launcher_background"
+        app:layout_constraintBottom_toTopOf="@+id/name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbari"
+        android:layout_marginBottom="15dp"/>
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Name"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:layout_marginBottom="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img"
+        app:layout_constraintBottom_toTopOf="@+id/counter"/>
+
+    <LinearLayout
+        android:id="@+id/counter"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:layout_marginBottom="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/name"
+        app:layout_constraintBottom_toTopOf="@+id/description"
+        >
+
+        <ImageView
+            android:id="@+id/minus"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/minus" />
+
+        <TextView
+            android:id="@+id/count"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="1"
+            android:textStyle="bold"
+            android:textSize="30sp"/>
+
+        <ImageView
+            android:id="@+id/plus"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/plus" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_marginBottom="15dp"
+        android:id="@+id/description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="15dp"
+        android:text="Delicious and freshly prepared food delivered fast to your doorstep. Enjoy a wide variety of meals, snacks, and desserts anytime!"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/counter"
+        app:layout_constraintBottom_toTopOf="@+id/username"
+        />
+
+    <EditText
+        android:layout_marginBottom="15dp"
+        android:id="@+id/username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="15dp"
+        android:hint="Enter you name"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/phone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/description" />
+
+    <EditText
+        android:layout_marginBottom="15dp"
+        android:id="@+id/phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter you phone no"
+        android:inputType="number"
+        android:layout_marginHorizontal="15dp"
+        app:layout_constraintBottom_toTopOf="@+id/pricelayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/username" />
+
+    <LinearLayout
+        android:layout_marginBottom="15dp"
+        android:id="@+id/pricelayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/btn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/phone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#FB0202"/>
+
+        <TextView
+            android:id="@+id/price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price"
+            android:textStyle="bold"
+            android:textSize="25sp"
+            android:textColor="#FB0202"/>
+
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/custrom_btn"
+        android:text="Order Now"
+        android:layout_marginHorizontal="15dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pricelayout" />
+    <!--    <ImageView-->
+    <!--        android:id="@+id/minus"-->
+    <!--        android:layout_width="80dp"-->
+    <!--        android:layout_height="40dp"-->
+    <!--        android:scaleType="fitXY"-->
+    <!--        android:src="@drawable/ic_launcher_background"-->
+    <!--        app:layout_constraintBottom_toBottomOf="@+id/count"-->
+    <!--        app:layout_constraintEnd_toStartOf="@+id/count"-->
+    <!--        app:layout_constraintStart_toStartOf="parent"-->
+    <!--        app:layout_constraintTop_toTopOf="@+id/count"-->
+    <!--        app:layout_constraintVertical_bias="0.0" />-->
+
+    <!--    <TextView-->
+    <!--          android:layout_width="40dp"-->
+    <!--          android:layout_height="40dp"-->
+    <!--          android:id="@+id/count"-->
+    <!--          android:text="1"-->
+    <!--          app:layout_constraintStart_toEndOf="@+id/minus"-->
+    <!--          app:layout_constraintEnd_toStartOf="@+id/plus"-->
+    <!--          app:layout_constraintTop_toBottomOf="@+id/name"-->
+    <!--          />-->
+
+    <!--      <ImageView-->
+    <!--          android:layout_width="80dp"-->
+    <!--          android:layout_height="40dp"-->
+    <!--          android:id="@+id/plus"-->
+    <!--          android:scaleType="fitXY"-->
+    <!--          android:src="@drawable/ic_launcher_background"-->
+    <!--          app:layout_constraintStart_toEndOf="@+id/count"-->
+    <!--          app:layout_constraintTop_toTopOf="@+id/count"-->
+    <!--          app:layout_constraintEnd_toEndOf="parent"-->
+    <!--          app:layout_constraintBottom_toBottomOf="@+id/count"/>-->
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

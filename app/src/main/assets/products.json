@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "img": "burger",
+    "name": "Burger",
+    "description": "Juicy beef patty with fresh lettuce, tomato, and cheese in a soft bun, perfect for a quick meal.",
+    "price": 80.0
+  },
+  {
+    "id": 2,
+    "img": "pizza",
+    "name": "Pizza",
+    "description": "Hot and cheesy pizza topped with fresh vegetables, herbs, and choice of sauce, baked to perfection.",
+    "price": 250.0
+  },
+  {
+    "id": 3,
+    "img": "jalebi",
+    "name": "Jalebi",
+    "description": "Crispy, sweet, spiral-shaped dessert soaked in sugar syrup, perfect for traditional celebrations.",
+    "price": 100.0
+  },
+  {
+    "id": 4,
+    "img": "samosa",
+    "name": "Samosa",
+    "description": "Crunchy triangular pastry filled with spicy potato and peas, served hot as a tasty snack.",
+    "price": 10.0
+  },
+  {
+    "id": 5,
+    "img": "icecream",
+    "name": "Ice cream",
+    "description": "Creamy and smooth ice cream available in multiple flavors, a delightful treat for all ages.",
+    "price": 70.0
+  },
+  {
+    "id": 6,
+    "img": "momos",
+    "name": "Momos",
+    "description": "Soft and juicy steamed or fried dumplings served hot with spicy chili sauce, perfect snack.",
+    "price": 120.0
+  },
+  {
+    "id": 7,
+    "img": "rasmalai",
+    "name": "Ras Malai",
+    "description": "Soft, spongy cheese dumplings soaked in sweet, creamy cardamom-flavored milk, garnished with nuts.",
+    "price": 80.0
+  },
+  {
+    "id": 8,
+    "img": "kheer",
+    "name": "Kheer",
+    "description": "Creamy rice pudding cooked with milk, sugar, and flavored with cardamom, garnished with almonds.",
+    "price": 80.0
+  },
+  {
+    "id": 9,
+    "img": "lassi",
+    "name": "Lassi",
+    "description": "Refreshing traditional yogurt-based drink, lightly sweetened and flavored with cardamom, perfect for hot summer days.",
+    "price": 50.0
+  },
+  {
+    "id": 10,
+    "img": "gulabjamun",
+    "name": "Gulab Jamun",
+    "description": "Soft and spongy deep-fried milk dumplings soaked in fragrant sugar syrup, a classic Indian dessert loved by everyone.",
+    "price": 200.0
+  },
+  {
+    "id": 11,
+    "img": "cake",
+    "name": "Cake",
+    "description": "Soft and moist cake topped with creamy frosting and fresh fruits, perfect for birthdays, parties, or dessert lovers.",
+    "price": 300.0
+  },
+  {
+    "id": 12,
+    "img": "dahivada",
+    "name": "Dahi Vada",
+    "description": "Soft lentil dumplings soaked in creamy yogurt, garnished with spices and coriander, perfect for a refreshing snack.",
+    "price": 50.0
+  },
+  {
+    "id": 13,
+    "img": "biryani",
+    "name": "Biryani",
+    "description": "Aromatic basmati rice cooked with a blend of traditional Indian spices, tender meat pieces, and fried onions for rich flavor.",
+    "price": 100.0
+  },
+  {
+    "id": 14,
+    "img": "mangoshake",
+    "name": "Mango Shake",
+    "description": "A rich and creamy mango shake made with fresh ripe mangoes, chilled milk, and a hint of sugar — perfect for summer refreshment and instant energy boost.",
+    "price": 80.0
+  },
+  {
+    "id": 15,
+    "img": "greenicecream",
+    "name": "Green Ice Cream",
+    "description": "Green ice cream is a creamy, refreshing dessert made with natural flavors like pistachio or matcha, offering a sweet, nutty, and slightly earthy taste.",
+    "price": 130.0
+  },
+  {
+    "id": 16,
+    "img": "rabri",
+    "name": "Rabri",
+    "description": "Rich and creamy traditional Indian dessert made by slow-cooking milk and adding sugar, garnished with nuts for extra flavor.",
+    "price": 90.0
+  },{
+  "id": 17,
+  "img": "orangeicecream",
+  "name": "Orange Ice Cream",
+  "description": "Refreshing and creamy orange-flavored ice cream made from real orange juice and zest, delivering a perfect balance of sweetness and tanginess for a delightful dessert experience.",
+  "price": 80.0
+},
+  {
+    "id": 18,
+    "img": "chocolateshake",
+    "name": "Chocolate Shake",
+    "description": "Rich and creamy chocolate milkshake made with real cocoa and chilled milk, perfect for chocolate lovers of all ages.",
+    "price": 120.0
+  },
+  {
+    "id": 19,
+    "img": "watermelonjuice",
+    "name": "Watermelon Juice",
+    "description": "Refreshing sweet watermelon juice made from fresh red watermelons, perfect for cooling down on a hot summer day.",
+    "price": 70.0
+  }
+
+]
